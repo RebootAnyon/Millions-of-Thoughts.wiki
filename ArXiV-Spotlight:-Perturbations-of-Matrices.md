@@ -1,0 +1,1 @@
+An inspiring figure from a [publication](http://arxiv.org/pdf/1404.4113v2.pdf), Figure 5 right, shows how lines in the space of matrices whose slopes are i.i.d. Gaussians exhibit the repulsion required for a topological interpretation.  
